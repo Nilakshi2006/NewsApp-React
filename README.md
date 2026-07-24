@@ -154,7 +154,7 @@ Displays:
 
 ## 📸 Screenshots
 
-![Home Page](../newsapp/src/ScreenShots/Home.png)
+![Home Page](./src/ScreenShots/Home.png)
 
 ---
 
