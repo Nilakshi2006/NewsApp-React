@@ -1,70 +1,171 @@
-# Getting Started with Create React App
+# 📰 NewsAxis
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+NewsAxis is a responsive news application built using **React.js** and **Bootstrap 5**. It displays news articles across multiple categories such as Business, Entertainment, Health, Science, Sports, Technology, and General.
 
-## Available Scripts
+The application demonstrates React class components, state management, props, reusable components, and category-based filtering while providing a clean and user-friendly interface.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📌 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Browse news by category
+- Responsive Bootstrap UI
+- Category navigation bar
+- Dynamic filtering using React State
+- News cards with images
+- Source, author, and published date
+- Read More / Show Less functionality
+- Placeholder image for missing news images
+- Sticky responsive navigation bar
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- React.js
+- JavaScript (ES6)
+- Bootstrap 5
+- HTML5
+- CSS3
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📂 Folder Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+NewsAxis/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── NavBar.js
+│   │   ├── News.js
+│   │   └── NewsItem.js
+│   │
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Clone the repository
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+git clone https://github.com/yourusername/NewsAxis.git
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Navigate into the project
 
-## Learn More
+```bash
+cd NewsAxis
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Install dependencies
 
-### Code Splitting
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+### Start the development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+The application will run at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+http://localhost:3000
+```
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🧩 Components
 
-### Deployment
+### NavBar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Displays all news categories
+- Allows users to switch between categories
+- Highlights the selected category
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### News
+
+- Stores and displays all news articles
+- Filters news according to selected category
+- Passes data to the NewsItem component
+
+---
+
+### NewsItem
+
+Displays:
+
+- News image
+- Title
+- Description
+- Author
+- Source
+- Published date
+- Read More / Show Less functionality
+
+---
+
+## 📚 Categories
+
+- General
+- Business
+- Entertainment
+- Health
+- Science
+- Sports
+- Technology
+
+---
+
+## 💡 React Concepts Used
+
+- React Class Components
+- State Management
+- Props
+- Conditional Rendering
+- Event Handling
+- Component Reusability
+- Array Mapping
+- Bootstrap Integration
+
+---
+
+## 📸 Screenshots
+
+![Home Page](../newsapp/src/ScreenShots/Home.png)
+
+---
+
+## 👨‍💻 Author
+
+**Nilakshi**
+
+GitHub: https://github.com/Nilakshi2006
+
+---
+
+## ⭐ If you like this project
+
+Give this repository a ⭐ on GitHub.
